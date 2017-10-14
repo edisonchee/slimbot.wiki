@@ -134,6 +134,8 @@ These are actually convenience methods that use the same underlying ```editMessa
 * editInlineMessageText
 * editInlineMessageCaption
 * editInlineMessageReplyMarkup
+* setInlineChatStickerSet
+* deleteInlineChatStickerSet
 
 Call these additional methods with ```inline_message_id``` rather than ```chat_id``` and ```message_id```.
 
