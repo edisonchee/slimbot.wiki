@@ -160,7 +160,7 @@ let server = restify.createServer();
 server.use(restify.bodyParser());
 
 // Setup webhook integration
-slimbot.setWebhook('https://www.example.com/bot_updates');
+slimbot.setWebhook({ url: 'https://www.example.com/bot_updates' });
 
 // Get webhook status
 slimbot.getWebhookInfo();
