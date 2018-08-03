@@ -132,6 +132,7 @@ slimbot.sendPhoto(chat_id, inputFile).then(message => {
 ## Additional methods implemented
 These are actually convenience methods that use the same underlying ```editMessageText``` method in the [API](https://core.telegram.org/bots/api#editmessagetext).
 * editInlineMessageText
+* editInlineMessageMedia
 * editInlineMessageCaption
 * editInlineMessageReplyMarkup
 * setInlineChatStickerSet
