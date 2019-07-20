@@ -148,6 +148,11 @@ slimbot.editMessageText('123456789', 1234, 'edited message');
 slimbot.editInlineMessageText('4321', 'edited message');
 ```
 
+## Stopping the bot
+```
+slimbot.stopPolling();
+```
+
 ## Webhook
 If you'd like more fine-grained control over how your bot receives updates, set up a webhook. At the moment, you will have to parse the updates yourself, giving you freedom in choosing a Node.js server framework of your liking.
 
