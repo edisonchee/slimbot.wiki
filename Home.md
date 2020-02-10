@@ -42,6 +42,8 @@ Events you can listen to:
 * 'chosen_inline_result'
 * 'shipping_query'
 * 'pre_checkout_query'
+* 'poll'
+* 'poll_answer'
 
 Take note that ```inline_query``` and ```chosen_inline_result``` only works if you have sent ```/setinline``` and ```/setinlinefeedback``` commands to @BotFather. [Read the docs for more information](https://core.telegram.org/bots/inline).
 
