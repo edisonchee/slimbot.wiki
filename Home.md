@@ -44,8 +44,12 @@ Events you can listen to:
 * 'pre_checkout_query'
 * 'poll'
 * 'poll_answer'
+* 'my_chat_member'
+* 'chat_member'
 
-Take note that ```inline_query``` and ```chosen_inline_result``` only works if you have sent ```/setinline``` and ```/setinlinefeedback``` commands to @BotFather. [Read the docs for more information](https://core.telegram.org/bots/inline).
+> Take note that ```inline_query``` and ```chosen_inline_result``` only works if you have sent ```/setinline``` and ```/setinlinefeedback``` commands to @BotFather. [Read the docs for more information](https://core.telegram.org/bots/inline).
+
+> The bot must be an administrator in the chat to receive `chat_member` updates about other chat members. By default, only `my_chat_member` updates about the bot _itself_ are received.
 
 ```javascript
 slimbot.on('message', message => {
@@ -56,25 +60,7 @@ slimbot.on('edited_message', message => {
   // do something with message
 });
 
-slimbot.on('channel_post', post => {
-  // do something with post
-});
-
-slimbot.on('edited_channel_post', post => {
-  // do something with post
-});
-
-slimbot.on('callback_query', query => {
-  // do something with query
-});
-
-slimbot.on('inline_query', query => {
-  // do something with query
-});
-
-slimbot.on('chosen_inline_result', result => {
-  // do something with result
-});
+// and many more...
 ```
 
 ## Methods
